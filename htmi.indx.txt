@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خدمة التنظيف - في الخدمة</title>
+    <style>
+        body { font-family: 'Tahoma', sans-serif; background-color: #f4f4f4; margin: 0; padding: 0; }
+        header { background-color: #2c3e50; color: white; padding: 20px; text-align: center; }
+        .container { max-width: 800px; margin: 20px auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        .contact-info { text-align: center; margin-bottom: 30px; }
+        .phone-btn { display: inline-block; background-color: #27ae60; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin: 5px; font-weight: bold; }
+        .facebook-link { display: block; margin-top: 10px; color: #2980b9; text-decoration: none; }
+        
+        /* نموذج طلب الخدمة */
+        form { display: flex; flex-direction: column; gap: 15px; }
+        input, textarea, select { padding: 10px; border: 1px solid #ddd; border-radius: 4px; }
+        button { background-color: #e67e22; color: white; border: none; padding: 15px; cursor: pointer; font-size: 16px; }
+        button:hover { background-color: #d35400; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>خدمة التنظيف في الخدمة</h1>
+    <p>نوفر لك عاملات نظافة محترفات ومسجلات لضمان أمانك وأمانهن</p>
+</header>
+
+<div class="container">
+    <!-- بيانات الاتصال التي طلبتها -->
+    <div class="contact-info">
+        <h3>احجز الآن تواصل معنا:</h3>
+        <a href="tel:01026360070" class="phone-btn">01026360070</a>
+        <a href="tel:01271710022" class="phone-btn">01271710022</a>
+        <br>
+        <a href="https://www.facebook.com/share/1DqUjJnHUw/" target="_blank" class="facebook-link">زور صفحتنا على فيسبوك</a>
+    </div>
+
+    <hr>
+
+    <!-- نموذج الطلب للعميل -->
+    <h2>اطلب خدمة نظافة</h2>
+    <form action="#" method="POST">
+        <label>الاسم:</label>
+        <input type="text" name="customer_name" placeholder="اكتب اسمك" required>
+
+        <label>رقم الهاتف:</label>
+        <input type="tel" name="customer_phone" placeholder="رقمك الموبايل" required>
+
+        <label>نوع المكان:</label>
+        <select name="place_type">
+            <option value="home">شقة/منزل</option>
+            <option value="store">محل تجاري</option>
+            <option value="office">مكتب</option>
+        </select>
+
+        <label>العنوان بالتفصيل:</label>
+        <textarea name="address" placeholder="اكتب العنوان الكامل ورقم الشقة..." required></textarea>
+
+        <label>هل تحتاجين أدوات تنظيف خاصة؟ (حدد إذا كان عندك أدواتك)</label>
+        <select name="tools_needed">
+            <option value="no">لا، سأجلب أنا الأدوات</option>
+            <option value="yes">نعم، أريد عاملة معها أدواتها</option>
+        </select>
+
+        <button type="submit">إرسال الطلب</button>
+    </form>
+</div>
+
+</body>
+</html>
